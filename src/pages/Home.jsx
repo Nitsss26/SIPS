@@ -29,12 +29,12 @@ const Home = () => {
   const navigate = useNavigate();
   const sectionRef = useRef(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  
+
   const { scrollYProgress } = useScroll({
     target: sectionRef,
     offset: ["start end", "end start"]
   });
-  
+
   const y = useTransform(scrollYProgress, [0, 1], [100, -100]);
   const opacity = useTransform(scrollYProgress, [0, 0.3, 0.7, 1], [0, 1, 1, 0]);
 
@@ -85,7 +85,7 @@ const Home = () => {
   return (
     <>
       {/* ================= PREMIUM NAVIGATION ================= */}
-      <motion.nav 
+      <motion.nav
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100"
@@ -93,7 +93,7 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 sm:h-20">
             {/* Logo */}
-            <motion.div 
+            <motion.div
               whileHover={{ scale: 1.02 }}
               className="flex items-center gap-3 cursor-pointer"
               onClick={() => navigate("/")}
@@ -132,7 +132,7 @@ const Home = () => {
             </div>
 
             {/* Mobile Menu Button */}
-            <button 
+            <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
             >
@@ -180,14 +180,14 @@ const Home = () => {
 
       {/* ================= FULLSCREEN HERO - NO DIALOG BOX ================= */}
       <section className="relative w-full h-[100svh] min-h-[600px] overflow-hidden bg-gray-900">
-        
+
         {/* Background Images with Crossfade */}
         <div className="absolute inset-0">
           {heroImages.map((img, index) => (
             <motion.div
               key={index}
               initial={false}
-              animate={{ 
+              animate={{
                 opacity: index === current ? 1 : 0,
                 scale: index === current ? 1 : 1.1
               }}
@@ -201,7 +201,7 @@ const Home = () => {
               />
             </motion.div>
           ))}
-          
+
           {/* Gradient Overlays for Text Readability */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
@@ -211,7 +211,7 @@ const Home = () => {
         <div className="relative z-10 h-full flex items-center pt-16 sm:pt-20">
           <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl">
-              
+
               {/* Badge */}
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -311,7 +311,7 @@ const Home = () => {
             </div>
             <div>
               <p className="font-bold text-gray-900 text-xs sm:text-sm">CBSE Affiliated</p>
-              <p className="text-gray-600 text-[10px] sm:text-xs">Nursery to Class X</p>
+              <p className="text-gray-600 text-[10px] sm:text-xs">Nursery to Class VIII</p>
             </div>
           </div>
         </motion.div>
@@ -322,9 +322,8 @@ const Home = () => {
             <button
               key={index}
               onClick={() => setCurrent(index)}
-              className={`h-2 rounded-full transition-all duration-300 ${
-                index === current ? "w-8 bg-orange-500" : "w-2 bg-white/50"
-              }`}
+              className={`h-2 rounded-full transition-all duration-300 ${index === current ? "w-8 bg-orange-500" : "w-2 bg-white/50"
+                }`}
             />
           ))}
         </div>
@@ -334,13 +333,13 @@ const Home = () => {
       <SmartSchoolApp />
       <Facilities />
 
-                 {/* ================= VIDEO SECTION - OPTIMIZED ================= */}
-      <section 
+      {/* ================= VIDEO SECTION - OPTIMIZED ================= */}
+      <section
         ref={sectionRef}
         className="relative py-16 sm:py-20 lg:py-32 bg-slate-50"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
+
           <div className="text-center mb-10 sm:mb-16">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full shadow-sm border border-slate-200 mb-4">
               <Sparkles className="w-4 h-4 text-amber-500" />
@@ -355,7 +354,7 @@ const Home = () => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
-            
+
             {/* Video Player - Optimized */}
             <div className="lg:col-span-8">
               <div className="relative rounded-2xl sm:rounded-3xl shadow-xl overflow-hidden bg-slate-900">
@@ -397,7 +396,7 @@ const Home = () => {
               {/* CTA Card */}
               <div className="bg-gradient-to-br from-indigo-600 to-purple-600 rounded-2xl p-4 sm:p-6 text-white">
                 <h4 className="text-lg font-bold mb-2">Ready to Join?</h4>
-                <p className="text-white/90 text-sm mb-4">Admissions open for Nursery to Class X</p>
+                <p className="text-white/90 text-sm mb-4">Admissions open for Nursery to Class VIII</p>
                 <button
                   onClick={() => navigate("/admissions")}
                   className="w-full py-3 rounded-lg bg-white text-indigo-600 font-bold text-sm hover:bg-slate-100 transition-colors"
