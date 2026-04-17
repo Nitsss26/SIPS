@@ -245,7 +245,7 @@ const Home = () => {
                 transition={{ delay: 0.5 }}
                 className="text-sm sm:text-base md:text-lg text-gray-200 mb-6 sm:mb-8 max-w-lg leading-relaxed"
               >
-                Empowering students with knowledge, creativity, and strong values from Nursery to Class 10th. Where learning meets excellence.
+                Empowering students with knowledge, creativity, and strong values from Nursery to Class 8th. Where learning meets excellence.
               </motion.p>
 
               {/* CTA Buttons */}

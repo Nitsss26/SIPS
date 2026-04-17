@@ -126,12 +126,12 @@ const ContactSection = () => {
     {
       icon: Mail,
       title: "Email Us",
-      info: "sips@gmail.com",
+      info: "sipsjankinagar@gmail.com",
       subInfo: "We reply within 24h",
       gradient: "from-emerald-500 via-teal-500 to-cyan-600",
       bgGradient: "from-emerald-100 via-teal-100 to-cyan-100",
       iconColor: "text-emerald-600",
-      href: "mailto:sips@gmail.com",
+      href: "mailto:sipsjankinagar@gmail.com",
       delay: 0.1
     },
     {
@@ -162,7 +162,7 @@ const ContactSection = () => {
     <section ref={containerRef} className="relative py-16 sm:py-20 md:py-24 lg:py-32 overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50">
       {/* Animated Background with Mouse Parallax */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <motion.div 
+        <motion.div
           className="absolute top-0 right-0 w-[400px] h-[400px] sm:w-[500px] sm:h-[500px] md:w-[600px] md:h-[600px] lg:w-[700px] lg:h-[700px] rounded-full blur-[80px] sm:blur-[100px] lg:blur-[120px]"
           style={{
             background: "radial-gradient(circle, rgba(59,130,246,0.3) 0%, transparent 70%)",
@@ -172,7 +172,7 @@ const ContactSection = () => {
           animate={{ scale: [1, 1.2, 1], rotate: [0, 180, 360] }}
           transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
         />
-        <motion.div 
+        <motion.div
           className="absolute bottom-0 left-0 w-[300px] h-[300px] sm:w-[400px] sm:h-[400px] md:w-[500px] md:h-[500px] lg:w-[600px] lg:h-[600px] rounded-full blur-[60px] sm:blur-[80px] lg:blur-[100px]"
           style={{
             background: "radial-gradient(circle, rgba(168,85,247,0.25) 0%, transparent 70%)",
@@ -182,13 +182,13 @@ const ContactSection = () => {
           animate={{ scale: [1.2, 1, 1.2], x: [0, 50, 0] }}
           transition={{ duration: 15, repeat: Infinity, ease: "easeInOut" }}
         />
-        <motion.div 
+        <motion.div
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] sm:w-[700px] sm:h-[700px] lg:w-[900px] lg:h-[900px] rounded-full blur-[100px] sm:blur-[120px] lg:blur-[150px]"
           style={{
             background: "radial-gradient(circle, rgba(99,102,241,0.15) 0%, transparent 70%)",
           }}
         />
-        
+
         {/* Floating particles - reduced on mobile */}
         {[...Array(10)].map((_, i) => (
           <motion.div
@@ -215,7 +215,7 @@ const ContactSection = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Ultra Premium Header - Responsive */}
-        <motion.div 
+        <motion.div
           className="text-center mb-12 sm:mb-16 md:mb-20"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -228,8 +228,8 @@ const ContactSection = () => {
             viewport={{ once: true }}
             className="inline-flex items-center gap-2 sm:gap-3 px-4 py-2 sm:px-6 sm:py-3 rounded-full bg-white shadow-xl border border-slate-100 mb-6 sm:mb-8"
           >
-            <motion.div 
-              animate={{ rotate: 360, scale: [1, 1.2, 1] }} 
+            <motion.div
+              animate={{ rotate: 360, scale: [1, 1.2, 1] }}
               transition={{ duration: 6, repeat: Infinity, ease: "linear" }}
             >
               <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 text-amber-500" />
@@ -259,8 +259,8 @@ const ContactSection = () => {
                 whileHover={{ scale: 1.02, x: 5 }}
                 style={{ perspective: 1000 }}
               >
-                <a 
-                  href={card.href || "#"} 
+                <a
+                  href={card.href || "#"}
                   target={card.href?.startsWith("http") ? "_blank" : undefined}
                   rel={card.href?.startsWith("http") ? "noopener noreferrer" : undefined}
                   className="block group relative"
@@ -268,9 +268,9 @@ const ContactSection = () => {
                   <div className={`absolute inset-0 bg-gradient-to-r ${card.gradient} rounded-2xl blur-lg opacity-0 group-hover:opacity-30 transition-all duration-500`} />
                   <div className="relative bg-white/90 backdrop-blur-xl p-4 sm:p-6 rounded-2xl border border-slate-200/60 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden">
                     <div className={`absolute top-0 right-0 w-24 h-24 sm:w-32 sm:h-32 bg-gradient-to-br ${card.gradient} opacity-10 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-500`} />
-                    
+
                     <div className="flex items-center gap-3 sm:gap-5 relative z-10">
-                      <motion.div 
+                      <motion.div
                         className={`w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-xl sm:rounded-2xl bg-gradient-to-br ${card.bgGradient} flex items-center justify-center shrink-0 shadow-lg`}
                         whileHover={{ rotate: 360, scale: 1.1 }}
                         transition={{ duration: 0.5 }}
@@ -306,14 +306,14 @@ const ContactSection = () => {
               <div className="absolute inset-0 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 rounded-2xl sm:rounded-3xl blur-xl opacity-30" />
               <div className="relative bg-gradient-to-br from-slate-900 to-slate-800 p-5 sm:p-8 rounded-2xl sm:rounded-3xl text-white shadow-2xl overflow-hidden">
                 <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wMyI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMiIvPjwvZz48L2c+PC9zdmc+')] opacity-50" />
-                
+
                 <div className="relative z-10">
                   <h3 className="font-bold text-lg sm:text-2xl mb-1 sm:mb-2 flex items-center gap-2 sm:gap-3">
                     <Share2 className="w-5 h-5 sm:w-6 sm:h-6 text-blue-400" />
                     Follow Our Journey
                   </h3>
                   <p className="text-slate-400 mb-4 sm:mb-6 text-xs sm:text-sm">Stay connected with us on social media</p>
-                  
+
                   <div className="flex gap-3 sm:gap-4">
                     {socialLinks.map((social, idx) => (
                       <motion.a
@@ -351,9 +351,9 @@ const ContactSection = () => {
           >
             <div className="relative">
               {/* Animated border gradient */}
-              <motion.div 
+              <motion.div
                 className="absolute -inset-[2px] bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 rounded-[1.5rem] sm:rounded-[2rem] opacity-75"
-                animate={{ 
+                animate={{
                   background: [
                     "linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899)",
                     "linear-gradient(180deg, #ec4899, #3b82f6, #8b5cf6)",
@@ -363,7 +363,7 @@ const ContactSection = () => {
                 }}
                 transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
               />
-              
+
               <div className="relative bg-white/95 backdrop-blur-2xl p-5 sm:p-8 md:p-10 lg:p-12 rounded-[1.5rem] sm:rounded-[2rem] shadow-2xl">
                 {/* Form Header - Responsive */}
                 <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4 mb-6 sm:mb-8 pb-4 sm:pb-6 border-b border-slate-100">
@@ -380,7 +380,7 @@ const ContactSection = () => {
                   {/* Form Grid - Responsive */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                     {/* Name Field */}
-                    <motion.div 
+                    <motion.div
                       className="relative group"
                       whileHover={{ scale: 1.01 }}
                     >
@@ -401,7 +401,7 @@ const ContactSection = () => {
                     </motion.div>
 
                     {/* Email Field */}
-                    <motion.div 
+                    <motion.div
                       className="relative group"
                       whileHover={{ scale: 1.01 }}
                     >
@@ -422,7 +422,7 @@ const ContactSection = () => {
                     </motion.div>
 
                     {/* Mobile Field */}
-                    <motion.div 
+                    <motion.div
                       className="relative group"
                       whileHover={{ scale: 1.01 }}
                     >
@@ -443,7 +443,7 @@ const ContactSection = () => {
                     </motion.div>
 
                     {/* Address Field */}
-                    <motion.div 
+                    <motion.div
                       className="relative group"
                       whileHover={{ scale: 1.01 }}
                     >
@@ -464,7 +464,7 @@ const ContactSection = () => {
                   </div>
 
                   {/* Message Field */}
-                  <motion.div 
+                  <motion.div
                     className="relative group"
                     whileHover={{ scale: 1.01 }}
                   >

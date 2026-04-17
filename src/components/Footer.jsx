@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { 
-  Facebook, 
-  Twitter, 
-  Instagram, 
-  Youtube, 
-  MapPin, 
-  Phone, 
-  Mail, 
+import {
+  Facebook,
+  Twitter,
+  Instagram,
+  Youtube,
+  MapPin,
+  Phone,
+  Mail,
   Clock,
   House,
   User,
@@ -36,21 +36,21 @@ const Footer = () => {
       <div className="relative w-full">
         {/* Main gradient line */}
         <div className="h-1 w-full bg-gradient-to-r from-transparent via-indigo-500 to-transparent" />
-        
+
         {/* Decorative elements */}
         <div className="absolute left-1/2 -translate-x-1/2 -top-3 w-6 h-6 bg-white rounded-full shadow-lg border border-indigo-200 flex items-center justify-center">
           <div className="w-2 h-2 bg-indigo-500 rounded-full" />
         </div>
-        
+
         {/* Shadow effect */}
         <div className="h-8 w-full bg-gradient-to-b from-slate-100/50 to-transparent pointer-events-none" />
       </div>
 
       <footer className="relative bg-slate-900 text-slate-300 font-sans overflow-hidden">
-        
+
         {/* Dark textured background */}
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:40px_40px]" />
-        
+
         {/* Subtle gradient orbs */}
         <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
           <div className="absolute top-0 right-1/4 w-96 h-96 bg-indigo-600/10 rounded-full blur-[100px]" />
@@ -61,7 +61,7 @@ const Footer = () => {
         <div className="relative z-10 border-b border-white/10">
           <div className="max-w-7xl mx-auto px-6 py-12 md:py-16">
             <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
-              
+
               {/* Left Content */}
               <motion.div
                 initial={{ opacity: 0, x: -30 }}
@@ -73,7 +73,7 @@ const Footer = () => {
                   <Sparkles className="w-4 h-4 text-amber-400" />
                   <span className="text-xs font-medium text-slate-400 tracking-wider uppercase">Begin Your Journey</span>
                 </div>
-                
+
                 <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-2">
                   Ready to shape your{" "}
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">
@@ -86,7 +86,7 @@ const Footer = () => {
               </motion.div>
 
               {/* Right Buttons */}
-              <motion.div 
+              <motion.div
                 initial={{ opacity: 0, x: 30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -119,7 +119,7 @@ const Footer = () => {
         {/* Main Footer Content */}
         <div className="relative z-10 max-w-7xl mx-auto px-6 py-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-            
+
             {/* Column 1 - About */}
             <div className="lg:col-span-1">
               <div className="flex items-center gap-3 mb-6">
@@ -147,10 +147,10 @@ const Footer = () => {
                   { icon: Instagram, url: "https://instagram.com", color: "hover:bg-pink-600" },
                   { icon: Youtube, url: "https://youtube.com", color: "hover:bg-red-600" }
                 ].map((social, idx) => (
-                  <motion.a 
+                  <motion.a
                     key={idx}
                     href={social.url}
-                    target="_blank" 
+                    target="_blank"
                     rel="noopener noreferrer"
                     className={`w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 ${social.color} hover:text-white transition-all duration-300`}
                     whileHover={{ y: -3, scale: 1.1 }}
@@ -177,8 +177,8 @@ const Footer = () => {
                   { to: "/contact", label: "Contact" }
                 ].map((link, idx) => (
                   <motion.li key={idx} whileHover={{ x: 3 }}>
-                    <Link 
-                      to={link.to} 
+                    <Link
+                      to={link.to}
                       className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors text-sm"
                     >
                       <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 group-hover:bg-white transition-colors"></span>
@@ -199,11 +199,11 @@ const Footer = () => {
                 {[
                   { icon: MapPin, text: "RXP2+45C, Parsauna, Uttar Pradesh 274309", href: "https://maps.google.com" },
                   { icon: Phone, text: "097923 47399", href: "tel:09792347399" },
-                  { icon: Mail, text: "sips@gmail.com", href: "mailto:sips@gmail.com" },
+                  { icon: Mail, text: "sipsjankinagar@gmail.com", href: "mailto:sipsjankinagar@gmail.com" },
                   { icon: Clock, text: "Mon - Sat: 08:30 AM - 03:00 PM", href: null }
                 ].map((item, idx) => (
-                  <motion.li 
-                    key={idx} 
+                  <motion.li
+                    key={idx}
                     className="flex items-start gap-3 group"
                     whileHover={{ x: 3 }}
                   >
@@ -233,10 +233,10 @@ const Footer = () => {
               <p className="text-slate-400 text-sm mb-4">
                 Subscribe to our newsletter for latest updates and events.
               </p>
-              
+
               <div className="flex gap-2">
-                <input 
-                  type="email" 
+                <input
+                  type="email"
                   placeholder="Your email"
                   className="flex-1 bg-white/5 border border-white/10 rounded-lg px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-indigo-500 transition-colors"
                 />
@@ -271,7 +271,7 @@ const Footer = () => {
         <div className="relative z-10 border-t border-white/10 bg-black/20 backdrop-blur-sm">
           <div className="max-w-7xl mx-auto px-6 py-4">
             <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-              
+
               {/* Copyright */}
               <p className="text-sm text-slate-400 flex items-center gap-2">
                 © {currentYear} Sahodara International Public School
