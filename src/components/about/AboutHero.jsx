@@ -27,7 +27,7 @@ const AboutHero = () => {
   const imageY = useTransform(scrollYProgress, [0, 1], ["0%", "5%"]);
 
   const highlights = [
-    "CBSE Affiliated Curriculum",
+    // "CBSE Affiliated Curriculum",
     "Smart Classrooms & Labs",
     "Sports & Cultural Activities",
     "Safe & Secure Campus"

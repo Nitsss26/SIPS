@@ -10,7 +10,8 @@ import {
   Phone, 
   Menu, 
   X,
-  ChevronRight
+  ChevronRight,
+  FileText
 } from "lucide-react";
 import logo from "../assets/images/logo.png";
 
@@ -119,6 +120,7 @@ const Navbar = memo(() => {
     { path: "/admissions", label: "Admissions", icon: GraduationCap },
     { path: "/gallery", label: "Gallery", icon: Image },
     { path: "/contact", label: "Contact", icon: Phone },
+    { path: "/mandatory-disclosure", label: "Mandatory Disclosure", icon: FileText },
   ];
 
   const isLinkActive = (path) => location.pathname === path;
@@ -127,7 +129,7 @@ const Navbar = memo(() => {
     <>
       {/* MAIN NAVBAR */}
       <header className="fixed top-0 left-0 right-0 z-[100] bg-white shadow-md">
-        <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
+        <div className="max-w-[1536px] mx-auto px-3 sm:px-4 lg:px-8">
           <div className="flex items-center justify-between h-16 sm:h-20 lg:h-24">
             
             {/* LOGO + SCHOOL NAME - Perfectly aligned side by side */}
@@ -159,14 +161,14 @@ const Navbar = memo(() => {
             </Link>
 
             {/* DESKTOP NAVIGATION */}
-            <nav className="hidden lg:flex items-center gap-1 ml-8 xl:ml-12">
+            <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 ml-auto mr-4 xl:mr-8">
               {navLinks.map((link) => {
                 const active = isLinkActive(link.path);
                 return (
                   <NavLink
                     key={link.path}
                     to={link.path}
-                    className={`relative px-4 py-2 text-sm font-medium rounded-full transition-all duration-300 group ${
+                    className={`relative px-3 xl:px-4 py-2 text-[13px] xl:text-sm font-medium rounded-full transition-all duration-300 group whitespace-nowrap ${
                       active ? "text-indigo-700" : "text-slate-600 hover:text-slate-900"
                     }`}
                   >

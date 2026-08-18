@@ -310,7 +310,7 @@ const Home = () => {
               <Shield className="w-4 h-4 sm:w-5 sm:h-5 text-green-600" />
             </div>
             <div>
-              <p className="font-bold text-gray-900 text-xs sm:text-sm">CBSE Affiliated</p>
+              {/* <p className="font-bold text-gray-900 text-xs sm:text-sm">CBSE Affiliated</p> */}
               <p className="text-gray-600 text-[10px] sm:text-xs">Nursery to Class VIII</p>
             </div>
           </div>

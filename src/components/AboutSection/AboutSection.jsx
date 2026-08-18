@@ -80,7 +80,7 @@ const Home = () => {
 
               {/* Description */}
               <p className="text-slate-500 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 sm:mb-8 max-w-xl mx-auto lg:mx-0">
-                Sahodara International Public School shapes future leaders through innovation, 
+                Sahodara International Public School shapes future leaders through innovation,
                 creativity, discipline, and global exposure. We nurture excellence beyond classrooms.
               </p>
 
@@ -139,7 +139,7 @@ const Home = () => {
                 </div>
                 <div className="flex items-center gap-1">
                   <CheckCircle className="w-4 h-4 text-emerald-500" />
-                  <span className="text-xs sm:text-sm text-slate-500">CBSE Affiliated</span>
+                  {/* <span className="text-xs sm:text-sm text-slate-500">CBSE Affiliated</span> */}
                 </div>
               </div>
 
@@ -150,10 +150,10 @@ const Home = () => {
 
               {/* Main Image Container */}
               <div className="relative w-full max-w-lg lg:max-w-none lg:w-full">
-                
+
                 {/* Animated Background Glow */}
                 <div className="absolute -inset-4 bg-gradient-to-r from-amber-200/50 via-orange-200/50 to-rose-200/50 rounded-3xl blur-2xl animate-pulse"></div>
-                
+
                 {/* Premium Image Wrapper */}
                 <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl shadow-slate-300/50 border-[6px] border-white">
                   <img
@@ -161,7 +161,7 @@ const Home = () => {
                     alt="School staff with honorable Director Mr. Shebin Abraham Sir"
                     className="w-full h-[380px] sm:h-[480px] lg:h-[580px] object-cover transform hover:scale-105 transition-transform duration-700"
                   />
-                  
+
                   {/* Premium Gradient Overlays */}
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent"></div>
                   <div className="absolute inset-0 bg-gradient-to-r from-amber-500/10 to-transparent"></div>
@@ -170,7 +170,7 @@ const Home = () => {
                   <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-8 lg:p-10">
                     {/* Elegant Top Border Line */}
                     <div className="w-20 h-1 bg-gradient-to-r from-amber-400 to-orange-500 mb-4 sm:mb-5"></div>
-                    
+
                     {/* Label with Crown Icon */}
                     <div className="flex items-center gap-2 mb-2 sm:mb-3">
                       <Crown className="w-4 h-4 sm:w-5 sm:h-5 text-amber-400" />
@@ -178,14 +178,14 @@ const Home = () => {
                         School Staff with Honorable
                       </span>
                     </div>
-                    
+
                     {/* Premium Name - Large & Elegant with Gradient */}
                     <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-black leading-tight mb-2 sm:mb-3">
                       <span className="bg-gradient-to-r from-white via-amber-100 to-amber-200 bg-clip-text text-transparent drop-shadow-2xl">
                         Mr. Shebin Abraham Sir
                       </span>
                     </h2>
-                    
+
                     {/* Title with Excellence Badge */}
                     <div className="flex items-center gap-2 sm:gap-3 flex-wrap">
                       <span className="text-white/90 text-sm sm:text-base lg:text-lg font-semibold">
@@ -195,7 +195,7 @@ const Home = () => {
                         Excellence
                       </span>
                     </div>
-                    
+
                     {/* Premium Stars Row with Separator */}
                     <div className="flex items-center gap-3 mt-4 sm:mt-5 pt-4 sm:pt-5 border-t border-white/10">
                       <div className="flex items-center gap-1">

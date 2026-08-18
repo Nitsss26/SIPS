@@ -82,6 +82,7 @@ const Academics = lazy(() => import("./pages/Academics"));
 const Admissions = lazy(() => import("./pages/Admissions"));
 const Gallery = lazy(() => import("./pages/Gallery"));
 const Contact = lazy(() => import("./pages/Contact"));
+const MandatoryDisclosure = lazy(() => import("./pages/MandatoryDisclosure"));
 
 // Simple loading component (shows while page loads)
 const PageLoader = () => (
@@ -135,6 +136,7 @@ function App() {
           <Route path="/admissions" element={<Admissions />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/mandatory-disclosure" element={<MandatoryDisclosure />} />
         </Routes>
       </Suspense>
 

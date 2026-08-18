@@ -136,7 +136,7 @@ const Footer = () => {
               </div>
 
               <p className="text-sm leading-relaxed text-slate-400 mb-6">
-                Empowering students with knowledge, values, and skills for a bright future. CBSE Affiliated Senior Secondary School.
+                Empowering students with knowledge, values, and skills for a bright future. Senior Secondary School.
               </p>
 
               {/* Social Icons */}
@@ -174,7 +174,8 @@ const Footer = () => {
                   { to: "/about", label: "About Us" },
                   { to: "/admissions", label: "Admissions" },
                   { to: "/gallery", label: "Gallery" },
-                  { to: "/contact", label: "Contact" }
+                  { to: "/contact", label: "Contact" },
+                  { to: "/mandatory-disclosure", label: "Mandatory Disclosure" }
                 ].map((link, idx) => (
                   <motion.li key={idx} whileHover={{ x: 3 }}>
                     <Link
