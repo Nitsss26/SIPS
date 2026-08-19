@@ -120,7 +120,7 @@ const Navbar = memo(() => {
     { path: "/admissions", label: "Admissions", icon: GraduationCap },
     { path: "/gallery", label: "Gallery", icon: Image },
     { path: "/contact", label: "Contact", icon: Phone },
-    { path: "/mandatory-disclosure", label: "Mandatory Disclosure", icon: FileText },
+    { path: "/Mandatory Disclosure Details.pdf", label: "Mandatory Disclosure", icon: FileText, external: true },
   ];
 
   const isLinkActive = (path) => location.pathname === path;
@@ -164,6 +164,27 @@ const Navbar = memo(() => {
             <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 ml-auto mr-4 xl:mr-8">
               {navLinks.map((link) => {
                 const active = isLinkActive(link.path);
+                
+                if (link.external) {
+                  return (
+                    <a
+                      key={link.path}
+                      href={link.path}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`relative px-3 xl:px-4 py-2 text-[13px] xl:text-sm font-medium rounded-full transition-all duration-300 group whitespace-nowrap ${
+                        active ? "text-indigo-700" : "text-slate-600 hover:text-slate-900"
+                      }`}
+                    >
+                      <span className="relative z-10 flex items-center gap-2">
+                        <link.icon className="w-4 h-4" />
+                        {link.label}
+                      </span>
+                      <div className="absolute inset-0 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-slate-100" />
+                    </a>
+                  );
+                }
+
                 return (
                   <NavLink
                     key={link.path}
@@ -268,6 +289,17 @@ const Navbar = memo(() => {
               <nav className="flex-1 overflow-y-auto py-4 px-3 space-y-2 bg-white">
                 {navLinks.map((link, index) => {
                   const active = isLinkActive(link.path);
+                  
+                  const linkContent = (
+                    <>
+                      <div className={`p-2 rounded-lg ${active ? "bg-white/20" : "bg-slate-100"}`}>
+                        <link.icon className={`w-5 h-5 ${active ? "text-white" : "text-slate-600"}`} />
+                      </div>
+                      <span className="font-semibold text-sm flex-1">{link.label}</span>
+                      <ChevronRight className={`w-4 h-4 ${active ? "text-white" : "text-slate-400"}`} />
+                    </>
+                  );
+
                   return (
                     <motion.div
                       key={link.path}
@@ -275,19 +307,29 @@ const Navbar = memo(() => {
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: index * 0.05, type: "spring", stiffness: 100 }}
                     >
-                      <Link
-                        to={link.path}
-                        onClick={() => setMenuOpen(false)}
-                        className={`flex items-center gap-3 px-3 py-3 rounded-xl transition-all duration-300 ${
-                          active ? "bg-indigo-700 text-white shadow-md shadow-indigo-700/20" : "text-slate-700 hover:bg-slate-100"
-                        }`}
-                      >
-                        <div className={`p-2 rounded-lg ${active ? "bg-white/20" : "bg-slate-100"}`}>
-                          <link.icon className={`w-5 h-5 ${active ? "text-white" : "text-slate-600"}`} />
-                        </div>
-                        <span className="font-semibold text-sm flex-1">{link.label}</span>
-                        <ChevronRight className={`w-4 h-4 ${active ? "text-white" : "text-slate-400"}`} />
-                      </Link>
+                      {link.external ? (
+                        <a
+                          href={link.path}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => setMenuOpen(false)}
+                          className={`flex items-center gap-3 px-3 py-3 rounded-xl transition-all duration-300 ${
+                            active ? "bg-indigo-700 text-white shadow-md shadow-indigo-700/20" : "text-slate-700 hover:bg-slate-100"
+                          }`}
+                        >
+                          {linkContent}
+                        </a>
+                      ) : (
+                        <Link
+                          to={link.path}
+                          onClick={() => setMenuOpen(false)}
+                          className={`flex items-center gap-3 px-3 py-3 rounded-xl transition-all duration-300 ${
+                            active ? "bg-indigo-700 text-white shadow-md shadow-indigo-700/20" : "text-slate-700 hover:bg-slate-100"
+                          }`}
+                        >
+                          {linkContent}
+                        </Link>
+                      )}
                     </motion.div>
                   );
                 })}

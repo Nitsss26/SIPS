@@ -175,16 +175,28 @@ const Footer = () => {
                   { to: "/admissions", label: "Admissions" },
                   { to: "/gallery", label: "Gallery" },
                   { to: "/contact", label: "Contact" },
-                  { to: "/mandatory-disclosure", label: "Mandatory Disclosure" }
+                  { to: "/Mandatory Disclosure Details.pdf", label: "Mandatory Disclosure", external: true }
                 ].map((link, idx) => (
                   <motion.li key={idx} whileHover={{ x: 3 }}>
-                    <Link
-                      to={link.to}
-                      className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors text-sm"
-                    >
-                      <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 group-hover:bg-white transition-colors"></span>
-                      {link.label}
-                    </Link>
+                    {link.external ? (
+                      <a
+                        href={link.to}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors text-sm"
+                      >
+                        <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 group-hover:bg-white transition-colors"></span>
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link
+                        to={link.to}
+                        className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors text-sm"
+                      >
+                        <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 group-hover:bg-white transition-colors"></span>
+                        {link.label}
+                      </Link>
+                    )}
                   </motion.li>
                 ))}
               </ul>
