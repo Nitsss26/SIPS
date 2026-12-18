@@ -8,6 +8,10 @@ const pdfs = [
   { name: "Building Safety Certificate", file: "Building Safety.pdf" },
   { name: "Fire Safety Certificate", file: "Fire Safety.pdf" },
   { name: "Water & Sanitation Certificate", file: "Water Sanitation Certificate.pdf" },
+  { name: "Fee Structure of the School", file: "FEE_STRUCTURE_OF_THE_SCHOOL.jpeg" },
+  { name: "Annual Academic Calendar", file: "ANNUAL_ACADEMIC_CALENDER.pdf" },
+  { name: "List of School Management Committee (SMC)", file: "LIST_OF_SCHOOL_MANAGEMENT_COMMITTEE_SMC.jpeg" },
+  { name: "List of Parents Teachers Association (PTA) Members", file: "LIST_OF_PARENTS_TEACHERS_ASSOCIATION_PTA_MEMBERS.pdf" },
 ];
 
 const MandatoryDisclosure = () => {
@@ -52,7 +56,9 @@ const MandatoryDisclosure = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold text-slate-800 text-lg">{pdf.name}</h3>
-                  <p className="text-slate-500 text-sm">PDF Document</p>
+                  <p className="text-slate-500 text-sm">
+                    {pdf.file.toLowerCase().endsWith(".pdf") ? "PDF Document" : "Image Document"}
+                  </p>
                 </div>
               </div>
 
